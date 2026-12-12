@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOCK BLISS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#160d2b">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- HOME SCREEN -->
+    <section id="homeScreen" class="screen">
+      <div class="welcome">
+        <div class="logo">💎</div>
+        <p class="small-label">WELCOME TO</p>
+        <h1>BLOCK <span>BLISS</span></h1>
+        <p class="subtitle">200 Levels. Endless Fun.</p>
+
+        <button class="main-btn" id="startBtn">PLAY NOW ✦</button>
+        <button class="secondary-btn" id="levelsBtn">SELECT LEVEL</button>
+      </div>
+
+      <div class="home-stats">
+        <div><strong id="homeProgress">1/200</strong><span>LEVELS</span></div>
+        <div><strong id="homeBest">0</strong><span>BEST SCORE</span></div>
+        <div><strong id="homeStars">0</strong><span>STARS</span></div>
+      </div>
+    </section>
+
+    <!-- LEVEL SELECTION -->
+    <section id="levelsScreen" class="screen hidden">
+      <div class="section-heading">
+        <button class="back-btn" id="levelsBack">←</button>
+        <div>
+          <h2>LEVEL SELECT</h2>
+          <p>Choose your next challenge</p>
+        </div>
+      </div>
+
+      <div class="level-progress">
+        <span id="levelProgressText">1 / 200 UNLOCKED</span>
+        <div class="progress-track">
+          <div id="levelProgressBar"></div>
+        </div>
+      </div>
+
+      <div class="level-grid" id="levelGrid"></div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="gameScreen" class="screen hidden">
+
+      <div class="game-top">
+        <button class="back-btn" id="gameBack">←</button>
+
+        <div>
+          <span class="small-label">CURRENT LEVEL</span>
+          <h2 id="levelTitle">LEVEL 1</h2>
+        </div>
+
+        <div class="objective">
+          <span>TARGET</span>
+          <strong id="targetScore">100</strong>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <span>SCORE</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>BEST</span>
+          <strong id="best">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>MOVES</span>
+          <strong id="moves">0</strong>
+        </div>
+      </div>
+
+      <div class="game-area">
+        <div class="board-heading">
+          <span>✦ YOUR PLAYGROUND</span>
+          <span id="difficulty">VERY EASY</span>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div class="message" id="message">
+          Drag a block onto the board!
+        </div>
+      </div>
+
+      <div class="tray-heading">CHOOSE YOUR BLOCKS</div>
+      <div id="tray" class="tray"></div>
+
+      <button class="restart-btn" id="restartBtn">↻ RESTART GAME</button>
+
+    </section>
+
+    <!-- RESULT POPUP -->
+    <div id="resultModal" class="modal hidden">
+      <div class="modal-card">
+        <div class="result-icon" id="resultIcon">🎉</div>
+        <h2 id="resultTitle">LEVEL COMPLETE!</h2>
+        <p id="resultText">Amazing work!</p>
+        <button class="main-btn" id="resultAction">NEXT LEVEL</button>
+        <button class="secondary-btn" id="resultHome">HOME</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
